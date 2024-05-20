@@ -1,5 +1,3 @@
-# Routes
-
   - [Imports do Routes](#imports-do-routes)
   - [Rotas da tabela Mesas](#rotas-da-tabela-mesas)
   - [Rotas da tabela Usuarios](#rotas-da-tabela-usuarios)
@@ -9,7 +7,7 @@
   - [Rotas da tabela Pedidos](#rotas-da-tabela-pedidos)
   - [Rotas da tabela ItensPedidos](#rotas-da-tabela-itenspedidos)
 
-## Imports do Routes
+# Imports do Routes
 
 1. `import { Router } from "express";`: Importa a função [Router()](https://expressjs.com/en/5x/api.html#router), onde usamos para criar um objeto de rotas do express.
 1. `import UsuarioController from "./Controller/usuarios.controller.js";`: Importa o [controller do model Usuario](./src/Controller/usuarios.controller.js)
@@ -21,7 +19,7 @@
 1. `import ItensPedidosController from "./Controller/itensPedidos.controller.js";`: Importa o [controller do model ItensPedidos](./src/Controller/itensPedidos.controller.js)
 
 
-## Rotas da tabela Mesas
+# Rotas da tabela Mesas
 
 ```Javascript
   router.get("/mesas", MesasController.getAllMesas); // Retorna todas as mesas cadastradas no banco de dados.
@@ -31,7 +29,7 @@
   router.get("/mesas/:id", MesasController.getMesaById); //  Retorna uma mesa buscando pelo id.
 ```
 
-## Rotas da tabela Usuarios
+# Rotas da tabela Usuarios
 
 ```Javascript
   router.get("/usuarios", UsuarioController.getAllUsuarios); // Retorna todas os usuarios cadastrados no banco de dados.
@@ -41,7 +39,7 @@
   router.get("/usuarios/:id", UsuarioController.getUsuarioById); //  Retorna um usuario buscando pelo id.
 ```
 
-## Rotas da tabela TipoItens
+# Rotas da tabela TipoItens
 
 ```Javascript
   router.get("/tipoitens", TipoItensController.getAllTipoItens); // Retorna todas os tipos de itens cadastrados no banco de dados.
@@ -51,7 +49,7 @@
   router.get("/tipoitens/:id", TipoItensController.getTipoItensById); //  Retorna um tipo de item buscando pelo id.
 ```
 
-## Rotas da tabela Itens
+# Rotas da tabela Itens
 
 ```Javascript
   router.get("/itens", ItensController.getAllItens); // Retorna todas os itens cadastrados no banco de dados.
@@ -61,7 +59,7 @@
   router.get("/itens/:id", ItensController.getItemById); //  Retorna um item buscando pelo id.
 ```
 
-## Rotas da tabela Comandas
+# Rotas da tabela Comandas
 
 ```Javascript
   router.get("/comandas", ComandasController.getAllComandas); // Retorna todas as comandas cadastradas no banco de dados.
@@ -71,7 +69,7 @@
   router.get("/comandas/:id", ComandasController.getComandaById); //  Retorna uma comanda buscando pelo id.
 ```
 
-## Rotas da tabela Pedidos
+# Rotas da tabela Pedidos
 
 ```Javascript
   router.get("/pedidos", PedidosController.getAllPedidos); // Retorna todas os pedidos cadastrados no banco de dados.
@@ -81,7 +79,7 @@
   router.get("/pedidos/:id", PedidosController.getPedidoById); //  Retorna um pedido buscando pelo id.
 ```
 
-## Rotas da tabela ItensPedidos
+# Rotas da tabela ItensPedidos
 
 ```Javascript
 router.get("/itenspedidos", ItensPedidosController.getAllItensPedidos); // Retorna todas os itens de um pedido cadastrados no banco de dados.
