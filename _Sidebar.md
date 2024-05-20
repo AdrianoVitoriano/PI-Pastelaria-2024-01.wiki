@@ -1,5 +1,5 @@
 
-- [Routes](#routes)
+- [Routes](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/Pastelaria-Central)
 - [Funcionalidades do projeto](#funcionalidades-do-projeto)
   - [app.js](#appjs)
     - [Imports](#imports-do-app)
