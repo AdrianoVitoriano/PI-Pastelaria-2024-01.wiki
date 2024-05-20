@@ -7,7 +7,7 @@
 
 Tem como propósito para criar a tabela mesas, especifícando as colunas e os tipos de dados que serão armazenados, além das relações que a tabela possuí.
 
-# Colunas do schema Mesas
+# Colunas do Schema Mesas
 
 1. `id`: chave primária, inteiro, auto-incremento;
 1. `localizacao`: texto.
