@@ -7,14 +7,7 @@
 > Esse é um projeto que está sendo desenvolvido para o Projeto integrador do 2° semestre de Análise e Desenvolvimento de Sistema, na Fatec Dr. Archimedes Lammoglia .
 
 
- - [Rotas](#rotas)
-  - [Rotas da tabela Mesas](#rotas-da-tabela-mesas)
-  - [Rotas da tabela Usuarios](#rotas-da-tabela-usuarios)
-  - [Rotas da tabela TipoItens](#rotas-da-tabela-tipoitens)
-  - [Rotas da tabela Itens](#rotas-da-tabela-itens)
-  - [Rotas da tabela Comandas](#rotas-da-tabela-comandas)
-  - [Rotas da tabela Pedidos](#rotas-da-tabela-pedidos)
-  - [Rotas da tabela ItensPedidos](#rotas-da-tabela-itenspedidos)
+- [Routes](#routes)
 - [Funcionalidades do projeto](#funcionalidades-do-projeto)
   - [app.js](#appjs)
     - [Imports](#imports-do-app)
