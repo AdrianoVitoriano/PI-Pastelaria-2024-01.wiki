@@ -22,7 +22,7 @@ Tem como propósito para criar a tabela itensPedidos, especifícando as colunas 
 Possuí os relacionamentos abaixo:
 
 1. Muitos para um com a tabela itens;
-1. Um para muitos com a tabela pedidos.
+1. Muitos para um com a tabela pedidos.
 
 # Schema ItensPedidos
 
