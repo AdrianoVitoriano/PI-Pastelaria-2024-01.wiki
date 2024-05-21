@@ -21,3 +21,4 @@
    - [PEDIDOS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/PEDIDOS.MODEL.JS)
    - [ITENSPEDIDOS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/ITENSPEDIDOS.MODEL.JS)
    - [COZINHA.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/COZINHA.MODEL.JS)
+ - [Validators](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/Validators)
