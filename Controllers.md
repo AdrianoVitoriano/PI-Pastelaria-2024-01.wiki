@@ -1,0 +1,1 @@
+Controllers são as funções chamadas pelas rotas, que recebem a requisição, processam e executam os processos necessários para inserir, alterar, consultar e deletar dados do banco de dados e posteriormente responder a requisição.
