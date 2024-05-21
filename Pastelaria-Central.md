@@ -6,62 +6,10 @@
 > [!IMPORTANT]
 > Esse é um projeto que está sendo desenvolvido para o Projeto integrador do 2° semestre de Análise e Desenvolvimento de Sistema, na Fatec Dr. Archimedes Lammoglia .
 
-
-- [Routes](#routes)
-- [Funcionalidades do projeto](#funcionalidades-do-projeto)
-  - [ormconfig.js](#ormconfigjs)
-    - [Imports](#imports-do-ormconfig)
-  
-  - [Models](#models)
-    - [Imports dos models](#imports-dos-models)
-    - [Estrutura](#estrutura)
-    - [mesas.model.js](#mesasmodeljs)
-      - [Colunas do Schema Mesas](#colunas-do-schema-mesas)
-      - [Schema Mesas](#schema-mesas)
-    - [tipoItens.model.js](#tipoitensmodeljs)
-      - [Colunas do Schema TipoItens](#colunas-do-schema-tipoitens)
-      - [Schema TipoItens](#schema-tipoitens)
-    - [usuarios.model.js](#usuariosmodeljs)
-      - [Colunas do Schema Usuarios](#colunas-do-schema-usuarios)
-      - [Schema Usuarios](#schema-usuarios)
-    - [itens.model.js](#itensmodeljs)
-      - [Colunas do Schema Itens](#colunas-do-schema-itens)
-      - [Schema Itens](#schema-itens)
-    - [comandas.model.js](#comandasmodeljs)
-      - [Colunas do Schema Comandas](#colunas-do-schema-comandas)
-      - [Schema Comandas](#schema-comandas)
-    - [pedidos.model.js](#pedidosmodeljs)
-      - [Colunas do Schema Pedidos](#colunas-do-schema-pedidos)
-      - [Schema Pedidos](#schema-pedidos)
-    - [itensPedidos.model.js](#itenspedidosmodeljs)
-      - [Colunas do Schema ItensPedidos](#colunas-do-schema-itenspedidos)
-      - [Schema ItensPedidos](#schema-itenspedidos)
-  - [Controllers](#controllers)
-
----
-
-# lorem
-
-lorem
-
-# Sobre o Projeto
-
-# Rotas
-
-
-# Funcionalidades do projeto
-
-
-
-
-### Funções ou comandos mais utilizados no routes
+# Funções ou comandos mais utilizados no routes
 
 - `export const router = Router();`: Exporta e atribui a constante router a função Router do express.
 - `router.MetodoDeRequisição("/CaminhoDaRota", Controller.Função);`: Essa é a estrutura básica para criar uma rota usando o router do express. Para visualizar todas as rotas clique [aqui](#rotas). Veja a documentação oficial [aqui](https://expressjs.com/en/5x/api.html#router)
-
-## Controllers
-
-Controllers são as funções chamadas pelas rotas, que recebem a requisição, processam e executam os processos necessários para inserir, alterar, consultar e deletar dados do banco de dados e posteriormente responder a requisição.
 
 ### mesas.controller.js
 
