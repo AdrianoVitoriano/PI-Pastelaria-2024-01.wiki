@@ -49,10 +49,10 @@ Inicializa o banco de dados.
   ```Javascript
   dataBase // Variável do Banco de dados
   .initialize() // Função para inicializar o Banco de dados
-  .then(() => { // Se deu certo ele entra aqui
+  .then(() => { // Se inicializou o banco sem erros
     console.log(`Banco de dados inicializado`);
   })
-  .catch((err) => { // Se deu algum erro ele entra aqui
+  .catch((err) => { // Se deu algum erro
     console.error(`Erro ao inicializar o banco de dados`, err);
   });
   ```
