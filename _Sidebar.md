@@ -13,7 +13,7 @@
    - [ITENSPEDIDOS.MODEL.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/ITENSPEDIDOS.MODEL.JS)
    - [COZINHA.MODEL.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/COZINHA.MODEL.JS)
  - [Controllers](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/Controllers)
-   - [MESAS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/CONTROLLER.MODEL.JS)
+   - [MESAS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/MESAS.MODEL.JS)
    - [TIPOITENS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/TIPOITENS.MODEL.JS)
    - [USUARIOS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/USUARIOS.MODEL.JS)
    - [ITENS.CONTROLLER.JS](https://github.com/AdrianoVitoriano/PI-Pastelaria-2024-01/wiki/ITENS.MODEL.JS)
