@@ -4,4 +4,4 @@
 
 # _Sobre o projeto_
 
-O projeto tem como objetivo gerir o sistema de comandas de uma pastelaria
+O projeto tem como objetivo criar um sistema para gerir as comandas da Pastelaria Central.
